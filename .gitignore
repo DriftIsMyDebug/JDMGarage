@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# JDM Garage - local application data
+sto_data.json
+sto_data_backup.json
+
+# Temporary files
+*.tmp
